@@ -133,7 +133,7 @@ Make the title _imperative_<sup>[1](https://github.com/HighOutputVentures/engine
 <details>
 <summary><b>Example(s)</b></summary>
 
-Write a migration script for handling hashed value for field, `bankAccountNumber`.
+<code>Write a migration script for handling hashed value for field, `bankAccountNumber`</code>.
 
 </details>
 
