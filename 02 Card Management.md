@@ -2,13 +2,14 @@
 Add guidelines and lean processes on different issue types, columns and swimlanes to easily track meaningful progress.
 
 # EPIC CARD
-## What is an Epic?
+
+## Description
 Are large bodies of work that can be broken down into a number of smaller tasks (called stories).
 
-## Why should we create an Epic?
+## Why should we create it?
 To categorize and organize common pieces for the required work into a shippable pieces.
 
-## When should I create an Epic?
+## When should I create it?
 When there are initiatives or a features that can be break into deliverable pieces.
 
 ## Difference between Epic and the other issue types?
