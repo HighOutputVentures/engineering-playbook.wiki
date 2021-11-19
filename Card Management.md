@@ -227,7 +227,7 @@ For example:
 
 New user can't view homescreen when certain events
 
-# Columns
+# Board Columns
 
 ## To Do
 These are priority cards moved from the Backlog and ready for development.
@@ -254,7 +254,7 @@ These are cards that passed the testing phase.
 ## Card Flow
 _TODO_ Draw a diagram here
 
-# Swimlanes
+# Board Swimlanes
 
 ## Resources
 1. [Scaled Agile Framework - Epic](https://www.scaledagileframework.com/epic/)
