@@ -1,37 +1,6 @@
 # Overview
+Add guidelines and lean processes on different issue types, columns and swimlanes to easily track meaningful progress.
 
-## Epic
-See more details of [Epic](https://github.com/HighOutputVentures/engineering-playbook/blob/main/agile-development/03-card-management/00_EPIC_CARD.md).
-
-## Story
-See more details of [Story](https://github.com/HighOutputVentures/engineering-playbook/blob/main/agile-development/03-card-management/01_STORY_CARD.md).
-
-## Task 
-See more details of [Task](https://github.com/HighOutputVentures/engineering-playbook/blob/main/agile-development/03-card-management/02_TASK_CARD.md).
-
-## Bug
-See more details of [Bug](https://github.com/HighOutputVentures/engineering-playbook/blob/main/agile-development/03-card-management/03_BUG_CARD.md).
-
-## Hotfix
-See more details of [Hotfix](https://github.com/HighOutputVentures/engineering-playbook/blob/main/agile-development/03-card-management/04_HOTFIX_CARD.md).
-
-## Sub-task
-See more details of [Sub-task](https://github.com/HighOutputVentures/engineering-playbook/blob/main/agile-development/03-card-management/05_SUB_TASK_CARD.md).
-
-## Issue
-See more details of [Issue](https://github.com/HighOutputVentures/engineering-playbook/blob/main/agile-development/03-card-management/06_ISSUE_CARD.md).
-
-## Columns
-
-## Swimlanes
-
-
-
-## References
-- https://www.notion.so/highoutput/Epic-c996f0c845d74fa1904cde7d285aa9de
-- https://www.notion.so/highoutput/User-Story-88cefd0ac2834f6b966eb58f8d10a0da
-- https://www.notion.so/highoutput/Acceptance-Criteria-a552f5f1d88a4813b9bbeef9a8bcc429
-- 
 # EPIC CARD
 ## What is an Epic?
 Are large bodies of work that can be broken down into a number of smaller tasks (called stories).
@@ -76,11 +45,6 @@ that <provides this value>
 unlike <competitor, current solution, non-existing solution>
 
 our solution <does something better -- the why?>
-
-## Resources
-1. [Scaled Agile Framework - Epic](https://www.scaledagileframework.com/epic/)
-2. [Atlassian's Agile Tutorial - Epic](https://www.atlassian.com/agile/tutorials/epics)
-3. [Atlassian's Project Management' Epics, Stories and Themes](https://www.atlassian.com/agile/project-management/epics-stories-themes)
 
 
 # STORY CARD
@@ -160,9 +124,6 @@ It should define the purpose and the additional details for this tasks.
 
     Please join us for dinner.
 
-## Resources
-1. https://stratejos.ai/blog/naming-task-bug-user-story-titles/
-
 # BUG CARD
 
 ## What is a Bug?
@@ -195,9 +156,6 @@ New user can't view homescreen when certain events
 
 Add actual result and the expected result.
 
-## Resources
-1. https://stratejos.ai/blog/naming-task-bug-user-story-titles/
-
 # HOTFIX CARD
 
 ## What is a Hotfix?
@@ -210,7 +168,7 @@ New user can't view homescreen
 
 > **NOTE**: There are several ways to format the title of a Hotfix card. 
 > 
-> Please see [Naming Bug Cards](https://stratejos.ai/blog/naming-task-bug-user-story-titles/)
+> Please see [Naming Hotfix Cards](https://stratejos.ai/blog/naming-task-bug-user-story-titles/)
 
 ## Writing a description guidelines
 Add more details to guide the developer(s), like screen shots and narrowing down scenarios.
@@ -248,9 +206,6 @@ The update would return an error message if the status is not PENDING.
 
     Please join us for dinner.
 
-## Resources
-1. 1. https://stratejos.ai/blog/naming-task-bug-user-story-titles/
-
 # ISSUE CARD
 
 ## What is an Issue?
@@ -271,9 +226,6 @@ Add more details to guide the developer(s), like screen shots and narrowing down
 For example:
 
 New user can't view homescreen when certain events
-
-## Resources
-1. https://stratejos.ai/blog/naming-task-bug-user-story-titles/
 
 # Columns
 
@@ -303,3 +255,9 @@ These are cards that passed the testing phase.
 _TODO_ Draw a diagram here
 
 # Swimlanes
+
+## Resources
+1. [Scaled Agile Framework - Epic](https://www.scaledagileframework.com/epic/)
+2. [Atlassian's Agile Tutorial - Epic](https://www.atlassian.com/agile/tutorials/epics)
+3. [Atlassian's Project Management' Epics, Stories and Themes](https://www.atlassian.com/agile/project-management/epics-stories-themes)
+4. https://stratejos.ai/blog/naming-task-bug-user-story-titles/
