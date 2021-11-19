@@ -143,6 +143,7 @@ It should define the purpose and the additional details for this tasks.
 
 ## Terms
 1. It expresses direct command, For example:
+
     Commit the message.
 
     Delete the row.
