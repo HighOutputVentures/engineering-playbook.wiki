@@ -18,17 +18,21 @@ Other card issue types describe a single piece of work, while epics on the other
 ## Naming title guidelines
 Make it shorter and easy to understand, you can initially name it like this.
 
-### Examples
+<details>
+<summary><b>Examples</b></summary>
 - Post
 - Notifications
-- Member Management 
+- Member Management
+</details>
 
 > **NOTE**: However, there are some instances that you want to further narrow down the scope to fit on a release cycle
 
-### Examples
+<details>
+<summary><b>Examples</b></summary>
 - Bookmark Post
 - View All Read Notifications
 - Update Members
+</details>
 
 ## Writing a description guidelines
 An elavator ptich (value statement) that describes the epic in a clear and concise way
