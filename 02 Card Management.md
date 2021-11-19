@@ -103,7 +103,15 @@ Make use of `Gherkin`'s syntax by using `GIVEN`, `WHEN`, `THEN` and many more.
 <details>
 <summary><b>Example(s)</b></summary>
 
-<code>GIVEN the request have the status PENDING<br/>WHEN the admin tries to approve it<br/>THEN it should return an error<br/></code>
+<code>
+
+GIVEN the request have the status PENDING
+
+WHEN the admin tries to approve it
+
+THEN it should return an error
+</code>
+
 </details>
 
 ## Terms
