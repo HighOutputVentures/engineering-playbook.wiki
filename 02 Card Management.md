@@ -50,10 +50,10 @@ our solution <does something better -- the why?>
 
 # STORY CARD
 
-## What is a Story / User Story?
+## Description
 A story is a behaviour or feature that a solution needs to implement in order to fulfill the needs of a user.
 
-## Why should we create a Story?
+## Why should we create it?
 1. It keeps focus on the user.
 2. It enables collaboration.
 3. It drives creative solutions.
