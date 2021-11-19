@@ -19,7 +19,7 @@ Other card issue types describe a single piece of work, while epics on the other
 Make it shorter and easy to understand, you can initially name it like this.
 
 <details>
-<summary><b>Examples</b></summary>
+<summary><b>Example(s)</b></summary>
 
 - Post
 
@@ -31,7 +31,7 @@ Make it shorter and easy to understand, you can initially name it like this.
 > **NOTE**: However, there are some instances that you want to further narrow down the scope to fit on a release cycle
 
 <details>
-<summary><b>Examples</b></summary>
+<summary><b>Example(s)</b></summary>
 
 - Bookmark Post
   
@@ -75,29 +75,41 @@ A story is a behaviour or feature that a solution needs to implement in order to
 ## Naming title guidelines
 Make the title _declarative_<sup>[1](https://github.com/HighOutputVentures/engineering-playbook/blob/main/agile-development/03-card-management/01_STORY_CARD.md#terms)</sup>.
 
-For example:
+
+<details>
+<summary><b>Example(s)</b></summary>
 
 Creator announces profile to Bitclout
+
+</details>
 
 ## Writing a description guidelines
 As as `<persona>`, I `<want to>`, `<so that>`.
 
-For example:
+<details>
+<summary><b>Example(s)</b></summary>
 
-```
+<code>
 As a Creator, I want to announce my newly created profile to Bitclout, so that they are aware I signed up on Jamclout.
-```
+</code>
+
+</details>
+
 
 ###  Acceptance Criteria
 Make use of `Gherkin`'s syntax by using `GIVEN`, `WHEN`, `THEN` and many more.
 
-For example:
 
-```gherkin
-GIVEN the request have the status PENDING
-WHEN the admin tries to approve it
-THEN it should return an error
-```
+<details>
+<summary><b>Example(s)</b></summary>
+
+<code>
+GIVEN the request have the status PENDING <br/>
+WHEN the admin tries to approve it <br/>
+THEN it should return an error <br/>
+</code>
+
+</details>
 
 ## Terms
 
@@ -117,12 +129,14 @@ It is a card, mostly used outside business flow.
 ## Naming title guidelines
 Make the title _imperative_<sup>[1](https://github.com/HighOutputVentures/engineering-playbook/blob/main/agile-development/03-card-management/02_TASK_CARD.md#terms)</sup>.
 
-For example:
+<details>
+<summary><b>Example(s)</b></summary>
 
 Write a migration script for handling hashed value for field, `bankAccountNumber`.
 
+</details>
+
 ## Writing a description guidelines
-For example:
 
 It should define the purpose and the additional details for this tasks.
 
@@ -160,11 +174,18 @@ Member should not be able to see the other member's status.
 ## Writing a description guidelines
 Add more details to guide the developer(s), like screen shots and narrowing down scenarios.
 
-For example:
+<details>
+<summary><b>Example(s)</b></summary>
 
 New user can't view homescreen when certain events
 
-Add actual result and the expected result.
+<br/>
+
+<p><q>Add actual result and the expected result.</q></p>
+</details>
+
+
+
 
 # HOTFIX CARD
 
