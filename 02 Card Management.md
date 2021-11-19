@@ -152,7 +152,7 @@ It should define the purpose and the additional details for this tasks.
 
 # BUG CARD
 
-## What is a Bug?
+## Description
 It is a problem that impairs a product or a service's functionality.
 
 ## Naming title guidelines
@@ -192,7 +192,7 @@ New user can't view homescreen when certain events
 
 # HOTFIX CARD
 
-## What is a Hotfix?
+## Description
 Unlike bug card, this card should be tested solely by developers who fixed this and bypasses the QA-related pipelines before release it to production.
 
 ## Naming title guidelines
@@ -219,7 +219,7 @@ Add more details to guide the developer(s), like screen shots and narrowing down
 
 # SUB-TASK CARD
 
-## What is a Sub-task?
+## Description
 This is to further break down Story Cards into fine-grained unit of work. This is also serve as a guide for developers.
 
 ## Naming title guidelines
@@ -252,7 +252,7 @@ It should define the purpose and the additional details for this tasks.
 
 # ISSUE CARD
 
-## What is an Issue?
+## Description
 This is a bug card under a specified story card. This can help us limit the scope of the incident
 
 ## Naming title guidelines
