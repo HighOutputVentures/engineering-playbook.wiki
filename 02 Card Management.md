@@ -196,9 +196,12 @@ New user can't view homescreen when certain events
 Unlike bug card, this card should be tested solely by developers who fixed this and bypasses the QA-related pipelines before release it to production.
 
 ## Naming title guidelines
-For example:
 
-New user can't view homescreen
+<details>
+<summary>Example(s)</summary>
+
+<code>New user can't view homescreen</code>
+</details>
 
 > **NOTE**: There are several ways to format the title of a Hotfix card. 
 > 
@@ -222,9 +225,11 @@ This is to further break down Story Cards into fine-grained unit of work. This i
 ## Naming title guidelines
 Make the title _imperative_<sup>[1](https://github.com/HighOutputVentures/engineering-playbook/blob/main/agile-development/03-card-management/02_SUB_TASK_CARD.md#terms)</sup>.
 
-For example:
+<details>
+<summary>Example(s)</summary>
 
-Add an GraphQL endpoint to update a pending item
+<code>Add an GraphQL endpoint to update a pending item</code>
+</details>
 
 ## Writing a description guidelines
 It should define the purpose and the additional details for this tasks.
