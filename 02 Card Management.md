@@ -286,7 +286,7 @@ These are priority cards moved from the Backlog and ready for development.
 These are cards that are ongoing.
 
 ## Blocked
-_TODO_
+_TODO_ Write a brief description
 
 ## In Review
 These are cards that are development done but is getting a review from other collaborators.
@@ -304,16 +304,17 @@ These are the cards that failed on testing.
 These are cards that passed the testing phase.
 
 ## Released
-_TODO_
+_TODO_ Write a brief description
 
 ## Card Flow
 _TODO_ Draw a diagram here
 
 # Board Swimlanes
+_TODO_ Write a brief description
 
 ## Resources
 1. [Scaled Agile Framework - Epic](https://www.scaledagileframework.com/epic/)
 2. [Atlassian's Agile Tutorial - Epic](https://www.atlassian.com/agile/tutorials/epics)
 3. [Atlassian's Project Management' Epics, Stories and Themes](https://www.atlassian.com/agile/project-management/epics-stories-themes)
-4. https://stratejos.ai/blog/naming-task-bug-user-story-titles/
-5. https://www.atlassian.com/agile/project-management/user-stories
+4. [Naming Task, Bug and User Story Titles](https://stratejos.ai/blog/naming-task-bug-user-story-titles/)
+5. [Atlassian's Agile Project Management - User Stories](https://www.atlassian.com/agile/project-management/user-stories)
