@@ -123,7 +123,7 @@ THEN it should return an error <br/>
 
 # TASK CARD
 
-## What is a Task?
+## Description
 It is a card, mostly used outside business flow.
 
 ## Naming title guidelines
@@ -165,11 +165,15 @@ We can format the bug card, like these:
 > 
 > Please see [Naming Bug Cards](https://stratejos.ai/blog/naming-task-bug-user-story-titles/)
 
-For example:
+<details>
+<summary><b>Example(s)</b></summary>
 
-New user can't view homescreen
+<code>New user can't view homescreen</code>
 
-Member should not be able to see the other member's status.
+<br/>
+
+<code>Member should not be able to see the other member's status.</code>
+</details>
 
 ## Writing a description guidelines
 Add more details to guide the developer(s), like screen shots and narrowing down scenarios.
@@ -183,9 +187,6 @@ New user can't view homescreen when certain events
 
 <p><q>Add actual result and the expected result.</q></p>
 </details>
-
-
-
 
 # HOTFIX CARD
 
@@ -204,9 +205,12 @@ New user can't view homescreen
 ## Writing a description guidelines
 Add more details to guide the developer(s), like screen shots and narrowing down scenarios.
 
-For example:
+<details>
+<summary><b>Example(s)</b></summary>
 
-New user can't view homescreen when certain events
+<code>New user can't view homescreen when certain events</code>
+</details>
+
 
 # SUB-TASK CARD
 
@@ -223,11 +227,13 @@ Add an GraphQL endpoint to update a pending item
 ## Writing a description guidelines
 It should define the purpose and the additional details for this tasks.
 
-For example:
+<details>
+<summary><b>Example(s)</b></summary>
 
-The item can be updated when the field, status, is PENDING.
+<code>The item can be updated when the field, status, is PENDING.</code>
 
-The update would return an error message if the status is not PENDING.
+<code>The update would return an error message if the status is not PENDING.</code>
+</details>
 
 ## Terms
 1. It expresses direct command, For example:
@@ -243,9 +249,13 @@ The update would return an error message if the status is not PENDING.
 This is a bug card under a specified story card. This can help us limit the scope of the incident
 
 ## Naming title guidelines
-For example:
+<details>
+<summary><b>Example(s)</b></summary>
 
-New user can't view homescreen
+<code>New user can't view homescreen</code>
+</details>
+
+
 
 > **NOTE**: There are several ways to format the title of a Issue card. 
 > 
@@ -254,9 +264,11 @@ New user can't view homescreen
 ## Writing a description guidelines
 Add more details to guide the developer(s), like screen shots and narrowing down scenarios.
 
-For example:
+<details>
+<summary><b>Example(s)</b></summary>
 
-New user can't view homescreen when certain events
+<code>New user can't view homescreen</code>
+</details>
 
 # Board Columns
 
@@ -265,6 +277,9 @@ These are priority cards moved from the Backlog and ready for development.
 
 ## In Progress
 These are cards that are ongoing.
+
+## Blocked
+_TODO_
 
 ## In Review
 These are cards that are development done but is getting a review from other collaborators.
@@ -281,6 +296,8 @@ These are the cards that failed on testing.
 ## Done
 These are cards that passed the testing phase.
 
+## Released
+_TODO_
 
 ## Card Flow
 _TODO_ Draw a diagram here
