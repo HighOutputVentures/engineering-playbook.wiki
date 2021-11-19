@@ -21,7 +21,9 @@ Make it shorter and easy to understand, you can initially name it like this.
 <details>
 <summary><b>Examples</b></summary>
 - Post
+
 - Notifications
+
 - Member Management
 </details>
 
@@ -30,7 +32,9 @@ Make it shorter and easy to understand, you can initially name it like this.
 <details>
 <summary><b>Examples</b></summary>
 - Bookmark Post
+  
 - View All Read Notifications
+
 - Update Members
 </details>
 
