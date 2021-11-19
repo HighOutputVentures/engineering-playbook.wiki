@@ -11,7 +11,7 @@ Please see, `Source Control`, for more details.
 - [ ] Card Labels/Tags
 - [ ] Components
 
-Please see, `Card Management` and `Backlog Management` , for more details.
+Please see, [`Card Management`](https://github.com/HighOutputVentures/engineering-playbook/wiki/02-Card-Management) and `Backlog Management` , for more details.
 
 ## Agile  Development
 - [ ] The Project Lead runs a Daily Standup
