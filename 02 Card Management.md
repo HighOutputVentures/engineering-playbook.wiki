@@ -9,7 +9,7 @@ Are large bodies of work that can be broken down into a number of smaller tasks 
 ## Why should we create it?
 To categorize and organize common pieces for the required work into a shippable pieces.
 
-## When should I create it?
+## When should we create it?
 When there are initiatives or a features that can be break into deliverable pieces.
 
 ## Difference between Epic and the other issue types?
