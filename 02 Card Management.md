@@ -312,7 +312,7 @@ _TODO_ Draw a diagram here
 # Board Swimlanes
 _TODO_ Write a brief description
 
-## Resources
+# Resources
 1. [Scaled Agile Framework - Epic](https://www.scaledagileframework.com/epic/)
 2. [Atlassian's Agile Tutorial - Epic](https://www.atlassian.com/agile/tutorials/epics)
 3. [Atlassian's Project Management' Epics, Stories and Themes](https://www.atlassian.com/agile/project-management/epics-stories-themes)
