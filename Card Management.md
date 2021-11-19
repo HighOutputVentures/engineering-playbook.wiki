@@ -95,10 +95,6 @@ THEN it should return an error
     
     User is frustrated.
 
-## Resources
-1. https://www.atlassian.com/agile/project-management/user-stories
-2. https://stratejos.ai/blog/naming-task-bug-user-story-titles/
-
 # TASK CARD
 
 ## What is a Task?
@@ -261,3 +257,4 @@ _TODO_ Draw a diagram here
 2. [Atlassian's Agile Tutorial - Epic](https://www.atlassian.com/agile/tutorials/epics)
 3. [Atlassian's Project Management' Epics, Stories and Themes](https://www.atlassian.com/agile/project-management/epics-stories-themes)
 4. https://stratejos.ai/blog/naming-task-bug-user-story-titles/
+5. https://www.atlassian.com/agile/project-management/user-stories
