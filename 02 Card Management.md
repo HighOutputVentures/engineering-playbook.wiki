@@ -41,21 +41,24 @@ Make it shorter and easy to understand, you can initially name it like this.
 </details>
 
 ## Writing a description guidelines
-An elavator ptich (value statement) that describes the epic in a clear and concise way
+An elavator ptich (value statement) that describes the epic in a clear and concise way.
 
-For  <customers>
+### Template
 
-Who <do something>
 
-The <solution>
+For  `<customers>`
 
-is a <something - the "how">
+Who `<do something>`
 
-that <provides this value>
+The `<solution>`
 
-unlike <competitor, current solution, non-existing solution>
+is a `<something - the "how">`
 
-our solution <does something better -- the why?>
+that `<provides this value>`
+
+unlike `<competitor, current solution, non-existing solution>`
+
+our solution `<does something better -- the why?>`
 
 
 # STORY CARD
