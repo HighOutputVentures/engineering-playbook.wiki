@@ -1,11 +1,10 @@
-# Source Control
-
-## Goal
+# Overview
+# Goals
 - Following industry best practice to work
 - Improve code quality by enforcing reviews before
 - Improve traceability of features and fixes through a clean commit history.
 
-## General Guidance
+# General Guidance
 Be consistent
 
 ## Create a new repository
