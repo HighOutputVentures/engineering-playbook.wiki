@@ -6,16 +6,6 @@ Reviewing  of PRs
 - Grow by learning
 - Develop shared understanding
 
-# Branch Policies
-Configure protected branches at Git
-
-## Advantage of `Squash and Merge`
-
-Follow the code standards
-
-
-Peer code reviews
-
 # Pull Request
 Changes should go througl Pull Request (PR) for code review.
 
