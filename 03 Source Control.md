@@ -5,7 +5,6 @@
 - Improve code quality by enforcing reviews before
 - Improve traceability of features and fixes through a clean commit history.
 
-
 ## General Guidance
 Be consistent
 
@@ -88,3 +87,5 @@ semver
 
 major.minor.patch
 
+
+## Git Guidance
