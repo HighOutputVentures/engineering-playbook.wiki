@@ -89,3 +89,8 @@ To achieve loosely coupled components. This will allow developers to detect brea
 - Patch - no api change, fixes, or enhancements
 
 ## Git Guidance
+
+
+## Resources
+1. https://github.com/angular/angular/blob/master/CONTRIBUTING.md#commit
+2. https://www.conventionalcommits.org/en/v1.0.0-beta.4/
