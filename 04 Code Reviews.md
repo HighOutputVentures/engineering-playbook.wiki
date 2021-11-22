@@ -134,7 +134,7 @@ If the reviewers have not responded in a reasonable time (a day or two), ping th
 - does the functionality fit in the bigger picture? Can it have negative effects to the overall system?
 - Security flaws
 - does the variable name reveal any customer specific information?
-- Is PII and EUII treated correctly? Are we logging any PII information?
+- Are we logging the customer's sensitive information?
 
 ### Style
 - Are there extraneous comments? If the code isn't clear enough to explain itself, then the code should be made simpler. Comments may be there to explain why some code exists.
