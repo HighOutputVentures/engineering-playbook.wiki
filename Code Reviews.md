@@ -1,6 +1,10 @@
 # Overview
+Reviewing  of PRs
 
-# Pull Request
+## Goals
+- Improve code quality
+- Grow by learning
+- Develop shared understanding
 
 # Branch Policies
 Configure protected branches at Git
@@ -11,6 +15,9 @@ Follow the code standards
 
 
 Peer code reviews
+
+# Pull Request
+Changes should go througl Pull Request (PR) for code review.
 
 # Author's Checklist
 ## Describe your PR
@@ -119,17 +126,22 @@ If the reviewers have not responded in a reasonable time (a day or two), ping th
 
 
 ## Eslint
-
+_TODO_
 
 ## Setting up Prettier
-
+_TODO_
 
 ## Pre-commit hooks
-
+_TODO_
 
 ## Auto formatting with VS Code
+_TODO_
 
 # Slack Bot Integration
 There are bot to help signal for code reviews.
 
 Please see, [HOV DevOps Bot](https://github.com/HighOutputVentures/hov-devops-bot)
+
+## Resources
+1. [High Output Engineering -- Code Review](https://www.notion.so/highoutput/Code-Review-80d4445e3527418a96e922bab557bd4b)
+2. 
