@@ -9,6 +9,42 @@ Reviewing  of PRs
 # Pull Request
 Changes should go througl Pull Request (PR) for code review.
 
+### Templates
+```markdown
+## Description
+
+Add description
+
+## References
+
+- [JIRA card](https://identifi.atlassian.net/browse/JAM-1)
+
+## Platform
+
+- [ ] Backend
+- [ ] Web
+- [ ] Mobile
+- [ ] DevOps
+- [ ] QA Automation
+
+## Types of changes
+
+- [ ] Bug fix
+- [ ] Non-breaking change
+- [ ] Breaking change
+
+## Affected Components
+
+- [ ] Admin
+- [ ] API
+- [ ] Integration
+- [ ] CI/CD
+- [ ] Terraform
+- [ ] Packer
+- [ ] Others
+
+```
+
 # Author's Checklist
 ## Describe your PR
 - Give the PR a descriptive title, so that other members can easily (in one short sentence) understand what a PR is about
