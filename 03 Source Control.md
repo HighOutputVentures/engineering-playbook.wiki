@@ -53,7 +53,7 @@ Make use of Squash and Merge
 ## Commit Message
 Follow this format:
 ```sh
-<type>(<optional scope>): <short summary>
+[type]([optional scope]): [short summary]
   │       │             │
   │       │             └─⫸ Summary in present tense and imperative form. Not capitalized. No period at the end.
   │       │
@@ -62,6 +62,9 @@ Follow this format:
   │
   └─⫸ Commit Type: build|ci|docs|feat|fix|perf|refactor|test
 
+[optional body]
+
+[optional footer]
 ```
 
 Example:
@@ -74,7 +77,9 @@ closes JAM-12
 ```
 
 ```
+feat: make lastname required
 
+BREAKING CHANGE: `lastname` would required during create/register of an account.
 ```
 ## Versioning
 To achieve loosely coupled components. This will allow developers to detect breaking changes or seamless updates (rollback and new release, A/B Testing, etc) just by looking at the version number
