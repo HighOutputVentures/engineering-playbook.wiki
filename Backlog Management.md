@@ -1,8 +1,8 @@
 # Overview
-_TODO_
+_WIP_
 
 # Backlog Refinement
-_TODO_
+_WIP_
 
 ## Goals
-_TODO_
+_WIP_

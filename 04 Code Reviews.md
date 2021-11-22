@@ -116,16 +116,16 @@ If the reviewers have not responded in a reasonable time (a day or two), ping th
 
 
 ## Eslint
-_TODO_
+_WIP_
 
 ## Setting up Prettier
-_TODO_
+_WIP_
 
 ## Pre-commit hooks
-_TODO_
+_WIP_
 
 ## Auto formatting with VS Code
-_TODO_
+_WIP_
 
 # Slack Bot Integration
 There are bot to help signal for code reviews.

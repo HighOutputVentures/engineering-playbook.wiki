@@ -38,7 +38,7 @@ Please see, `Retrospectives`, for more details.
 
 Please see, `Documentation`, for more details.
 ## Onboarding
-_TODO_
+_WIP_
 
 ## Developer Experience (DevEx)
 - [ ] It should execute tests (unit, integration and etc.)

@@ -307,7 +307,7 @@ These are cards that passed the testing phase.
 These are cards that got tagged using `Git`.
 
 ## Card Flow
-_TODO_ Draw a diagram here
+_WIP_ Draw a diagram here
 
 # Board Swimlanes
 It is a horizontal categorization of issues in the active Sprints of a Board. We can use it to help distinguish tasks of different categories, such as users, applications areas, etc.
