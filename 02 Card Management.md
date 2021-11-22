@@ -286,7 +286,7 @@ These are priority cards moved from the Backlog and ready for development.
 These are cards that are ongoing.
 
 ## Blocked
-_TODO_ Write a brief description
+Cards that were hindered by other issues.
 
 ## In Review
 These are cards that are development done but is getting a review from other collaborators.
@@ -304,13 +304,19 @@ These are the cards that failed on testing.
 These are cards that passed the testing phase.
 
 ## Released
-_TODO_ Write a brief description
+These are cards that got tagged using `Git`.
 
 ## Card Flow
 _TODO_ Draw a diagram here
 
 # Board Swimlanes
-_TODO_ Write a brief description
+It is a horizontal categorization of issues in the active Sprints of a Board. We can use it to help distinguish tasks of different categories, such as users, applications areas, etc.
+
+We can split it via:
+1. Stories
+2. Hotfix
+3. Bug
+4. Expedite
 
 # Resources
 1. [Scaled Agile Framework - Epic](https://www.scaledagileframework.com/epic/)

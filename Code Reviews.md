@@ -5,16 +5,7 @@
 # Branch Policies
 Configure protected branches at Git
 
-# Feedback 
-
-## Who are the reviewers?
-
-## Reviewer's Guide
-
-## Things you need to check
-
 ## Advantage of `Squash and Merge`
-
 
 Follow the code standards
 
@@ -128,8 +119,14 @@ If the reviewers have not responded in a reasonable time (a day or two), ping th
 
 
 ## Eslint
+
+
 ## Setting up Prettier
+
+
 ## Pre-commit hooks
+
+
 ## Auto formatting with VS Code
 
 # Slack Bot Integration
