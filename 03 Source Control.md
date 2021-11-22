@@ -25,7 +25,19 @@ Git Flow
 Trunk-Based
 
 ## Commit Message
-Imperative
+Follow this format:
+```sh
+type(scope): concise imperative message
+
+message body
+
+footer
+```
+
+For example,
+```
+feat(api): add basic member's CRUD API
+```
 
 ## Versioning
 semver
