@@ -29,3 +29,9 @@ Welcome to the `engineering-playbook` wiki!
 6. Documentation
 7. Onboarding
 8.  Developer Experience (DevEx)
+
+### Note helpers to take note of
+
+- ⚠️ - Warning
+- 💡 - Great Idea/Optimal Way
+- 📝 - Tips

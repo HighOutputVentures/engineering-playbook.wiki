@@ -271,7 +271,6 @@ This is a bug card under a specified story card. This can help us limit the scop
 </details>
 
 
-
 > **NOTE**: There are several ways to format the title of a Issue card. 
 > 
 > Please see [Naming Bug Cards](https://stratejos.ai/blog/naming-task-bug-user-story-titles/)
