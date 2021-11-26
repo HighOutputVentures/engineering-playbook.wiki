@@ -1,5 +1,5 @@
 # Overview
-This checklist helps to ensure that our projects meets our Engineering foundational practices.
+These are the checklists help to ensure that our projects meet our Engineering foundational practices.
 
 ## Source Control
 - [ ] Merges are done through Pull Request
