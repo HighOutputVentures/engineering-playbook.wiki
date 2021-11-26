@@ -1,5 +1,11 @@
 Welcome to the `engineering-playbook` wiki!
 
+<details>
+<summary>⭐ SEE NEW CHANGES:</summary>
+
+1. [Add User Story Mapping for Backlog Refinement and Task Tracking](https://github.com/HighOutputVentures/engineering-playbook/wiki/Backlog-Management)
+</details>
+
 # Table of Contents
 
 1. **Engineering Foundational Checklists**
