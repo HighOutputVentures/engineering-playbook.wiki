@@ -15,17 +15,19 @@ When there are initiatives or a features that can be break into deliverable piec
 ## Difference between Epic and the other issue types?
 Other card issue types describe a single piece of work, while epics on the other, are used to describe a group of issue relate to the same, larger body of work.
 
-## Naming title guidelines
+## Naming the `Title`
 Make it shorter and easy to understand, you can initially name it like this.
 
 <details>
 <summary><b>Example(s)</b></summary>
 
+<code>
 - Post
 
 - Notifications
 
 - Member Management
+</code>
 </details>
 
 > **NOTE**: However, there are some instances that you want to further narrow down the scope to fit on a release cycle
