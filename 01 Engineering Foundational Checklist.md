@@ -6,7 +6,7 @@ This checklist helps to ensure that our projects meets our Engineering foundatio
 - [ ] Pull Request's reference related work items
 - [ ] It follows commit message guidelines
 
-Please see, `Source Control`, for more details.
+Please see, [`Source Control`](https://github.com/HighOutputVentures/engineering-playbook/wiki/03-Source-Control), for more details.
 
 ## Task Tracking
 - [ ] Boards are organized (labels, columns, swimlanes)
@@ -28,7 +28,7 @@ Please see, `Agile Development`, for more details.
 - [ ] It should follow the code standards
 - [ ] Linters, unit tests, build pipelines should be setup
 
-Please see, `Code Reviews`, for more details.
+Please see, [`Code Reviews`](https://github.com/HighOutputVentures/engineering-playbook/wiki/04-Code-Reviews), for more details.
 ## Retrospectives
 - [ ] It should be conducted once a week
 
@@ -40,6 +40,7 @@ Please see, `Retrospectives`, for more details.
 - [ ] Tech Stack (programming language, framework, and etc.)
 
 Please see, `Documentation`, for more details.
+
 ## Onboarding
 _WIP_
 
