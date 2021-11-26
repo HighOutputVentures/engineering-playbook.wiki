@@ -32,6 +32,19 @@ Welcome to the `engineering-playbook` wiki!
 
 ### Note helpers to take note of
 
-- ⚠️ - Warning
-- 💡 - Great Idea/Optimal Way
-- 📝 - Tips
+- ⚠️ - **Warning**
+
+> **⚠️ TAKE NOTE:** This is an Example
+
+
+- 💡 - **Great Idea/Optimal Way**
+
+
+> **💡 IT'S BEST:** This is an example
+
+- 📝 - **Tips**
+
+> **📝 Follow these 2 amazing steps:** 
+>
+> 1. THIS IS AN EXAMPLE
+> 2. TRYING THIS OUT
