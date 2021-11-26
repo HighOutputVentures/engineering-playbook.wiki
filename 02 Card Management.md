@@ -71,7 +71,6 @@ A story is a behavior or feature that a solution needs to implement in order to 
 2. It enables collaboration.
 3. It drives creative solutions.
 4. It creates momentum.
-
 ## Naming title guidelines
 Make the title _declarative_<sup>[1](https://github.com/HighOutputVentures/engineering-playbook/blob/main/agile-development/03-card-management/01_STORY_CARD.md#terms)</sup>.
 
