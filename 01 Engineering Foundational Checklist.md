@@ -32,7 +32,7 @@ Please see, [`Code Reviews`](https://github.com/HighOutputVentures/engineering-p
 ## Retrospectives
 - [ ] It should be conducted once a week
 
-Please see, `Retrospectives`, for more details.
+Please see, [`Retrospectives`](), for more details.
 
 ## Documentation
 - [ ] It should have project overview (vision, objectives, features, and etc.)
