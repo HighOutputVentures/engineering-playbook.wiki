@@ -21,13 +21,11 @@ Make it shorter and easy to understand, you can initially name it like this.
 <details>
 <summary><b>Example(s)</b></summary>
 
-<code>
-- Post
+    - Post
 
-- Notifications
+    - Notifications
 
-- Member Management
-</code>
+    - Member Management
 </details>
 
 > **NOTE**: However, there are some instances that you want to further narrow down the scope to fit on a release cycle
