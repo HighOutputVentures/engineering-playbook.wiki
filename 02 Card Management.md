@@ -41,7 +41,7 @@ Make it shorter and easy to understand, you can initially name it like this.
 </details>
 
 ## Writing a description guidelines
-An elavator ptich (value statement) that describes the epic in a clear and concise way.
+An elavator pitch (value statement) that describes the epic in a clear and concise way.
 
 ### Template
 
