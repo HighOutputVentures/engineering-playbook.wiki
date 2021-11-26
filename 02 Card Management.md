@@ -43,8 +43,7 @@ Make it shorter and easy to understand, you can initially name it like this.
 ## Writing a description guidelines
 An elavator pitch (value statement) that describes the epic in a clear and concise way.
 
-### Template
-
+### You can follow this kind of format
 
 For  `<customers>`
 
