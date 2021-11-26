@@ -44,35 +44,6 @@ ___
 
 6. A practice for **categorization, prioritization and refinement**.
 
-## Benefits
-The following are some of the ways that story mapping helps team improve their processes for building products that the user love.
-
-### **Focuses on user value**
-
-We are envisioning the perspective of the user. This way we can focus what efforts for the user to the best outcomes. An outside-in approach.
-
-### **Prioritizes the right work**
-
-Building a holistic visualization of all the work necessary to deliver product experience can help teams decide what is most important.
-
-### **Drives clear, well-sized requirements**
-
-We struggle on writing strong user stories and requirements. We can make bigger stories and break those stories into a smaller ones. With the samller workable items we can illustrate how these items fit together.
-
-### **Delivers new value early and often**
-
-We can group smaller stories into iterations and get feedback early on. This way we can know the value and task we should prioritize to have an impactful product.
-
-### **Exposes risks and dependencies**
-
-Due to having a holistic view of the product we have crutch for visualization about the potential blocks, risks and dependencies that should be mitigateed in order to have deliver a product.
-
-### **Builds team consensus**
-
-For each story we made, we have a shared view of a customer/user and the work that is required or improve. This kind of practice or exercise lead to shared understanding on what to build, when and why.
-
-___
-
 ## First things First.
 
 ### Define the Right Product Owner
@@ -189,6 +160,8 @@ ___
 
    Make use of colors and divide by swimlanes to indicate the value of that said stories
 
+   ![User Story Mapping Swimlanes](./assets/user-story-mapping-swimlanes.png)
+
 6. **Identify gaps, dependencies, technical requirements, and alternatives**
 
    Collaborate with other members to enrich and validate the story map
@@ -196,6 +169,8 @@ ___
 7. **Plan for the prioritize items**
 
    Plan items that are the top priority for development
+
+   ![User Story Mapping Prioritization](./assets/user-story-mapping-prioritization.png)
 
 ## What are some challenges of user story mapping?
 - No clear customer
