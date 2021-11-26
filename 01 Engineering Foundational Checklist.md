@@ -14,7 +14,7 @@ Please see, [`Source Control`](https://github.com/HighOutputVentures/engineering
 - [ ] Card Labels/Tags
 - [ ] Components
 
-Please see, [`Card Management`](https://github.com/HighOutputVentures/engineering-playbook/wiki/02-Card-Management) and `Backlog Management` , for more details.
+Please see, [`Card Management`](https://github.com/HighOutputVentures/engineering-playbook/wiki/02-Card-Management) for more details.
 
 ## Agile  Development
 - [ ] Agile processes and practices are clearly defined within the team.
