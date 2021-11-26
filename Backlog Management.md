@@ -5,6 +5,9 @@ _WIP_
 _WIP_
 
 # Backlog Refinement
+
+Although there several ways to groom and refine the backlogs, we  must still pick a way where we can refine more and collaborate at the same time.
+
 ## User Story Mapping
 
 > It is a dead simple idea. Talk about the user's journey through your product by building a simple model that tells your user's story as you do.

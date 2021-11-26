@@ -63,7 +63,7 @@ our solution `<does something better -- the why?>`
 # STORY CARD
 
 ## Description
-A story is a behavior or feature that a solution needs to implement in order to fulfill the needs of a user.
+A story is a behavior or feature that a solution needs to implement in order to fulfill the needs, from the user's perspective.
 
 ## Why should we create it?
 1. It **keeps focus on the user**.
