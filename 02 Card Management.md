@@ -77,7 +77,7 @@ Make the title _declarative_<sup>[1](https://github.com/HighOutputVentures/engin
 <details>
 <summary><b>Example(s)</b></summary>
 
-Creator announces profile to Bitclout
+    Creator announces profile to Bitclout
 
 </details>
 
@@ -87,14 +87,16 @@ As as `<persona>`, I `<want to>`, `<so that>`.
 <details>
 <summary><b>Example(s)</b></summary>
 
-<code>
-As a Creator, I want to announce my newly created profile to Bitclout, so that they are aware I signed up on Jamclout.
-</code>
+
+    As a Creator, I want to announce my newly created profile to Bitclout, so that they are aware I signed up on Jamclout.
+
 
 </details>
 
+Add more details to eliminate assumptions.
 
 ###  Acceptance Criteria
+
 Make use of `Gherkin`'s syntax by using `GIVEN`, `WHEN`, `THEN` and many more.
 
 
@@ -102,11 +104,11 @@ Make use of `Gherkin`'s syntax by using `GIVEN`, `WHEN`, `THEN` and many more.
 <summary><b>Example(s)</b></summary>
 
 
-GIVEN the request have the status PENDING
+    GIVEN the request have the status PENDING
 
-WHEN the admin tries to approve it
+    WHEN the admin tries to approve it
 
-THEN it should return an error
+    THEN it should return an error
 
 </details>
 
@@ -114,24 +116,24 @@ THEN it should return an error
 
 1. It consists of a subject and a predicate, For example.
     
-    My patient is having a hard time.
-    
-    The sky is blue.
-    
-    User is frustrated.
+        My patient is having a hard time.
+        
+        The sky is blue.
+        
+        User is frustrated.
 
 # TASK CARD
 
 ## Description
 It is a card, mostly used outside business flow.
 
-## Naming title guidelines
+## Writing a `Title`
 Make the title _imperative_<sup>[1](https://github.com/HighOutputVentures/engineering-playbook/blob/main/agile-development/03-card-management/02_TASK_CARD.md#terms)</sup>.
 
 <details>
 <summary><b>Example(s)</b></summary>
 
-<code>Write a migration script for handling hashed value for field, `bankAccountNumber`</code>.
+    Write a migration script for handling hashed value for field, `bankAccountNumber`.
 
 </details>
 
@@ -142,11 +144,11 @@ It should define the purpose and the additional details for this tasks.
 ## Terms
 1. It expresses direct command, For example:
 
-    Commit the message.
+        Commit the message.
 
-    Delete the row.
+        Delete the row.
 
-    Please join us for dinner.
+        Please join us for dinner.
 
 # BUG CARD
 
@@ -158,7 +160,9 @@ Naming the title for a bug card should help developers point out a specific prob
 
 We can format the bug card, like these:
 1. `<persona / type of user>` `<contraction>` `<perform action>`
+
 2. `<system feature> should <expected behavior> but doesn't`
+
 3. `<persona / type of user> <gets result> but should <get different result>`
 
 > **NOTE**: There are several ways to format the title of a Bug card. 
@@ -168,11 +172,10 @@ We can format the bug card, like these:
 <details>
 <summary><b>Example(s)</b></summary>
 
-<code>New user can't view homescreen</code>
+    New user can't view homescreen
 
-<br/>
 
-<code>Member should not be able to see the other member's status.</code>
+    Member should not be able to see the other member's status.
 </details>
 
 ## Writing a description guidelines
