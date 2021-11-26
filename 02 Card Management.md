@@ -82,7 +82,14 @@ Make the title _declarative_<sup>[1](https://github.com/HighOutputVentures/engin
 </details>
 
 ## Writing a description guidelines
+
+Follow this format.
+
 As as `<persona>`, I `<want to>`, `<so that>`.
+
+1. `Persona` - can be an Admin, Creator, Recruiter, Manager.
+2. `Want to` - What the persona wants to achieve.
+3. `So that` - Why do they need to achieve it.
 
 <details>
 <summary><b>Example(s)</b></summary>
