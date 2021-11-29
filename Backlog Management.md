@@ -183,6 +183,7 @@ ___
 
 ## TIPS
 - Refrain from using `Themes`, `Epic`, `Functions`, and `Features`.
+- Identify the Personas.
 - Identify the _Opening Game_ (Add backbones)
 - Identify the _Mid Game_ (Add steps to complete the backbone)
 - Identify the _End Game_ (Research, game changer)
