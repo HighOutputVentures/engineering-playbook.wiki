@@ -18,7 +18,7 @@ It is to build products based on actual demand and not on forecasts.
 
 ## Checklist
 
-- [ ] - Add ruleset for the project's pull system. For example, don't pull any cards if the assigned card is not Done.
+- [ ] - Add ruleset for the project's pull system. For example, don't pull any cards if the assigned card is not `Done` yet.
 
 - [ ] - Limit work in progress or add limit to necessary columns in board
 
