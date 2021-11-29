@@ -213,6 +213,8 @@ It is encourage to include the members when mapping the story. This will reduce 
 - Specfications
 - Requirements
 
+
+**We can start by**:
 1. Think
 2. Write down the idea, _after thinking it_
 3. Explain your idea
