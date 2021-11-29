@@ -296,11 +296,11 @@ User story mapping is reliable even for the existing projects or even for the pr
 
 User story mapping is NOT the way to gather user requirements. It is a way to gather user's demands. By doing this, we can distinguish what features have the biggest impact. 
 
-A supercharged story mapping is used together with Agile Framework Kanban + a Pull System Task Assignment.
+A supercharged story mapping is used together with Agile Framework **Kanban + Pull System Task Assignment**.
 
-Kanban - by limiting cards based on the user's demands that comes from the User Story Mapping and by making use of board column's limits.
+**Kanban** - by limiting cards based on the user's demands that comes from the User Story Mapping and by making use of board column's limits.
 
-Pull System - to set our own pace, based on the refined cards, this will avoid waste so that you can allocate manpower and resources well.
+**Pull System** - to set our own pace, based on the refined cards, this will avoid waste so that you can allocate manpower and resources well.
 
 ### It has an end goal
 
