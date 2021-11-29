@@ -206,7 +206,7 @@ Anyone can participate in mapping user stories.
 5. **Developer** are the one who completes the user stories.
 
 
-It is encourage to include the members when mapping the story. This will reduce loop holes
+It is encourage to include ALL the members when mapping the user stories. This will reduce loop holes.
 
 ### You can spearate it by tags:
 - Products
