@@ -4,6 +4,7 @@ Welcome to the `engineering-playbook` wiki!
 <summary>⭐ SEE NEW CHANGES:</summary>
 
 1. [Add User Story Mapping for Backlog Refinement and Task Tracking](https://github.com/HighOutputVentures/engineering-playbook/wiki/Backlog-Management)
+2. [Add Pull System Task Assignment](https://github.com/HighOutputVentures/engineering-playbook/wiki/Pull-System-Task-Assignment)
 </details>
 
 # Table of Contents
