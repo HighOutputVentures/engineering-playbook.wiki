@@ -313,6 +313,9 @@ These are cards that passed the testing phase.
 ## Released
 These are cards that got tagged using `Git`.
 
+## Example
+![Jira Board Columns](assets/jira-board-columns.png)
+
 ## Card Flow
 _WIP_ Draw a diagram here
 
