@@ -269,8 +269,9 @@ Desired Outcomes?
    A story map will illustrate what you already have and the missing pieces you’ll need to make the new functionality work just as well as your current offering.
 
 
-**FIRST STEP**
-Regardless of whether your product is still theoretical or has been kicking around for decades, story mapping starts with personas -- you must know who will be using your product and what they're trying to accomplish.
+> **💡 A better first step**
+> 
+> Regardless of whether your product is still theoretical or has been kicking around for decades, **story mapping starts with personas -- you must know who will be using your product and what they're trying to accomplish**.
 
 
 ## STORY MAPPING MYTHS
