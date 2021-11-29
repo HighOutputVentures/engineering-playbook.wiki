@@ -275,7 +275,7 @@ Desired Outcomes?
 > Regardless of whether your product is still theoretical or has been kicking around for decades, **story mapping starts with personas -- you must know who will be using your product and what they're trying to accomplish**.
 
 
-## STORY MAPPING MYTHS
+## USER STORY MAPPING MYTHS
 
 1. This work is only for the Product team or UI/UX team.
 2. It can ONLY be done at the start of the project.
