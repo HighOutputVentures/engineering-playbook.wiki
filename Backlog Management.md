@@ -254,19 +254,19 @@ Desired Outcomes?
 ## WHEN CAN WE USE IT?
 1. **Working on an MVP**?
 
-It is a great way to identify minimum requirements and functionality you need to test your concept.
+   It is a great way to identify minimum requirements and functionality you need to test your concept.
 
 2. **Trying to Figure out how to improve on version 1.0**?
 
-A story map can visually display all of the potential enhancements you could add and help your team have quality conversations about what will most impact your users.
+   A story map can visually display all of the potential enhancements you could add and help your team have quality conversations about what will most impact your users.
 
 3. **Managing your backlog a growing session**?
 
-Story mapping helps you tame the backlog by giving each item some context and forcing prioritization and grouping with a big-picture view; plus, it can highlight gaps you might have never noticed otherwise.
+   Story mapping helps you tame the backlog by giving each item some context and forcing prioritization and grouping with a big-picture view; plus, it can highlight gaps you might have never noticed otherwise.
 
 4. **Branching out with a new product extension**?
 
-A story map will illustrate what you already have and the missing pieces you’ll need to make the new functionality work just as well as your current offering.
+   A story map will illustrate what you already have and the missing pieces you’ll need to make the new functionality work just as well as your current offering.
 
 
 **FIRST STEP**
