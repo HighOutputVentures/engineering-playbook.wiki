@@ -63,7 +63,7 @@ They can also pitch simple but effective idea during the mapping of user stories
 
 > **NOTE**: Having these an Empathetic Team and a Directly Responsible Invdividual-Type of PO is a strong combination to meet small deadlines.
 
-### Forget the terminilogies used in JIRA
+### Forget the terminologies used in JIRA
 
 Forget about the `THEMES`, `EPIC`, `STORY CARDS`, and `FEATURES`.
 
