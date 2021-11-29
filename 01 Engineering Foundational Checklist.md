@@ -22,7 +22,7 @@ Please see, [`Card Management`](https://github.com/HighOutputVentures/engineerin
 - [ ] Backlog refinement
 - [ ] Pull system task assignment
 
-Please see, [`Backlog Refinement`](), [`Pull System Task Assignment`](), and [`Daily Standup`]() for more details.
+Please see, [`Backlog Refinement`](), [`Pull System Task Assignment`](https://github.com/HighOutputVentures/engineering-playbook/wiki/Pull-System-Task-Assignment), and [`Daily Standup`]() for more details.
 
 ## Code Reviews
 - [ ] It should follow the code standards
