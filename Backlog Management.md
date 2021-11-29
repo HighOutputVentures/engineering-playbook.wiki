@@ -365,3 +365,4 @@ Unlike User Story Mapping, it focuses more on the whole vision of the product ta
 10. https://www.visual-paradigm.com/guide/agile-software-development/what-is-user-story-mapping/
 11. https://www.productplan.com/learn/prioritize-product-backlog/
 12. https://go.productplan.com/product-strategy-playbook/
+13. https://www.easyagile.com/blog/the-ultimate-guide-to-user-story-maps/
