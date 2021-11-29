@@ -329,10 +329,25 @@ It is easy to be distracted by a minute detail and it is advice to have an initi
 4. Re-evaluate the level one and two items on your backlog regularly
 
 
+## User story mapping vs Event Storming
+
+Event Storming is more high-level than the User Story Mapping.
+
+Event Storming should be done early so we can write down business events, commands that triggers those events and reactions.
+
+User Story Mapping on the other hand, the main focus is to refine the backlog to deliver an MVP or working product based on the user's journey.
+
+## User story mapping vs journey mapping
+
+Journey mapping is for UX designers where they value the experience of the user's more rather than the holistic view of the product. It is more focus on the single persona or customer.
+
+Unlike User Story Mapping, it focuses more on the whole vision of the product taking by using user experience as a crutch.
+
 ## Challenges if we incoroporate this in our workflow
 1. Jira have flat backlogs
-2. We might use 2 different tools
-3. Jira does not have color indicator
+2. Lack of utility product for User story mapping
+3. We might use 2 different tools
+4. Jira does not have color indicator
 
 
 ## Resources
