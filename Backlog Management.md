@@ -208,7 +208,7 @@ Anyone can participate in mapping user stories.
 
 It is encourage to include ALL the members when mapping the user stories. This will reduce loop holes.
 
-### You can spearate it by tags:
+### You can separate it by tags:
 - Products
 - Features
 - Enhancements
