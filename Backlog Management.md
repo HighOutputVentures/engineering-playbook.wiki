@@ -276,11 +276,34 @@ Desired Outcomes?
 
 
 ## STORY MAPPING MYTHS
-1. It has an end goal.
-2. It eliminates loopholes.
-3. It enables seamless collaboration.
+
+1. This work is only for the Product team or UI/UX team.
+2. It can ONLY be done at the start of the project.
+3. It is the way of gathering user requirements.
+4. It has an end goal.
+5. It eliminates loopholes.
+6. It enables seamless collaboration.
+
+### Only for Product Team or UI/UX team
+
+No it's a collaborative work where the core functions are initially set up by the users and product designers. Verification and elimination of redundancies is done by the whole team.
+
+### It can only be done at the start of the project
+
+User story mapping is reliable even for the existing projects or even for the projects that only have internal users.
+
+### It is the way of gathering user requirements
+
+User story mapping is NOT the way to gather user requirements. It is a way to gather user's demands. By doing this, we can distinguish what features have the biggest impact. 
+
+A supercharged story mapping is used together with Agile Framework Kanban + a Pull System Task Assignment.
+
+Kanban - by limiting cards based on the user's demands that comes from the User Story Mapping and by making use of board column's limits.
+
+Pull System - to set our own pace, based on the refined cards, this will avoid waste so that you can allocate manpower and resources well.
 
 ### It has an end goal
+
 Mapping stories are continuous. It will never be "done".
 
 As we complete the steps, new ones get prioritized and additional steps are getting added.
@@ -291,8 +314,13 @@ So whether you leave your story map up/out and update it or rebuild it from scra
 
 ### It eliminates loopholes
 
+It does not eliminate discrepancies or loopholes but **greatly reduce it**.
+
 ### It enables seamless collaboration
 
+It does not create a seamless collaboration but **shorten feedback loop**. 
+
+It is easy to be distracted by a minute detail and it is advice to have an initiator or some kind of facilitator in this session.
 
 ## User Story Mapping as Backlog Refinement
 1. Arrange the top items on your product backlog to represent the prioritized items
