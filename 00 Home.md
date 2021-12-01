@@ -14,7 +14,7 @@ Welcome to the `engineering-playbook` wiki!
    1. [Overview](https://github.com/HighOutputVentures/engineering-playbook/blob/main/agile-development)
    2. [Daily Standup](https://github.com/HighOutputVentures/engineering-playbook/tree/main/agile-development/00-daily-standup)
    3. [Open Collaboration](https://github.com/HighOutputVentures/engineering-playbook/tree/main/agile-development/01-open-collaboration)
-   4. [Backlog Management](https://github.com/HighOutputVentures/engineering-playbook/tree/main/agile-development/02-backlog-management)
+   4. [Backlog Management](https://github.com/HighOutputVentures/engineering-playbook/wiki/Backlog-Management)
    5. [Card Management](https://github.com/HighOutputVentures/engineering-playbook/tree/main/agile-development/03-card-management)
    6. [Pull System Task Assignment](https://github.com/HighOutputVentures/engineering-playbook/wiki/Pull-System-Task-Assignment)
    7. [Definition of Done](https://github.com/HighOutputVentures/engineering-playbook/tree/main/agile-development/04-definition-of-done)
