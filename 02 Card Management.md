@@ -286,6 +286,9 @@ Add more details to guide the developer(s), like screen shots and narrowing down
 
 # Board Columns
 
+## Example
+![Jira Board Columns](assets/jira-board-columns.png)
+
 ## To Do
 These are priority cards moved from the Backlog and ready for development.
 
@@ -313,9 +316,6 @@ These are cards that passed the testing phase.
 ## Released
 These are cards that got tagged using `Git`.
 
-## Example
-![Jira Board Columns](assets/jira-board-columns.png)
-
 ## Card Flow
 _WIP_ Draw a diagram here
 
@@ -327,6 +327,16 @@ We can split it via:
 2. Hotfix
 3. Bug
 4. Expedite
+
+## Card Organization
+We can make use of Jira. In it you make use of `Component`.
+
+Using Components we can organize the card by Specialties. 
+
+For example:
+1. Operations
+2. Projection
+3. Test Automation
 
 # Resources
 1. [Scaled Agile Framework - Epic](https://www.scaledagileframework.com/epic/)
