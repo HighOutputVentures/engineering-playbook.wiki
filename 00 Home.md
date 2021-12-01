@@ -19,9 +19,8 @@ Welcome to the `engineering-playbook` wiki!
    6. [Pull System Task Assignment](https://github.com/HighOutputVentures/engineering-playbook/wiki/Pull-System-Task-Assignment)
    7. [Definition of Done](https://github.com/HighOutputVentures/engineering-playbook/tree/main/agile-development/04-definition-of-done)
    8. [Retrospectives](https://github.com/HighOutputVentures/engineering-playbook/wiki/Retrospectives)
-   9. [Release Notes](https://github.com/HighOutputVentures/engineering-playbook/tree/main/agile-development/06-release-notes)
 3. Developing
-   1. Introduction
+   1. Overview
    2. Refactoring
    3. Feature Flags and Promotion
 4. Code Reviews
