@@ -338,6 +338,12 @@ For example:
 2. Projection
 3. Test Automation
 
+
+### First create a component
+_PUT AN IMAGE HERE_
+
+
+
 # Resources
 1. [Scaled Agile Framework - Epic](https://www.scaledagileframework.com/epic/)
 2. [Atlassian's Agile Tutorial - Epic](https://www.atlassian.com/agile/tutorials/epics)
