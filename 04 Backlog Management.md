@@ -23,7 +23,7 @@ Although there several ways to groom and refine the backlogs, we  must still pic
 ___
 
 ## Current Challenges
-1. We just make story cards from breaking down epic cards without knowing why do we need it.
+1. We just make story cards just for the sake of breaking down _Epic Cards_ without knowing the purpose of it.
 
 2. We are quite reactive to UI/UX design to know the user flow.
 
