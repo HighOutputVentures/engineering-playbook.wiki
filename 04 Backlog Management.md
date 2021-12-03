@@ -23,13 +23,11 @@ Although there several ways to groom and refine the backlogs, we  must still pic
 ___
 
 ## Current Challenges
-1. We have a meeting called Backlog grooming and it takes time.
+1. We just make story cards from breaking down epic cards without knowing why do we need it.
 
-2. We just make story cards from breaking down epic cards without knowing why do we need it.
+2. We are quite reactive to UI/UX design to know the user flow.
 
-3. We are quite reactive to UI/UX design to know the user flow.
-
-4. The team does not have a shared understanding of the product.
+3. The team does not have a shared understanding of the product.
 
 ## Motivation on why we need to use this and why is this beneficial for us.
 1. **It puts the individuals working on it first** over what processes we incorporate and tools we should use.
