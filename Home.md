@@ -10,6 +10,7 @@ Welcome to the `engineering-playbook` wiki!
 # Table of Contents
 
 1. **Engineering Foundational Checklists**
+   1. [Overview](https://github.com/HighOutputVentures/engineering-playbook/wiki/01-Engineering-Foundational-Checklist)
 2. **Agile Development**
    1. [Overview](https://github.com/HighOutputVentures/engineering-playbook/blob/main/agile-development)
    2. [Daily Standup](https://github.com/HighOutputVentures/engineering-playbook/tree/main/agile-development/00-daily-standup)
