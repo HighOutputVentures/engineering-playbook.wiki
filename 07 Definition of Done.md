@@ -1,4 +1,10 @@
 # Overview
+Provides list of example checklists to verify that the user story or release is a success.
+
+## Goals
+To help clarify the expectations of all team members and judge if a story is complete or a release has been confirmed as a success.
+
+To close a user story, a milestone or set for a release it is important to verify that the tasks are complete.
 
 ## User Story
 - [ ] - Acceptance criteria are met
