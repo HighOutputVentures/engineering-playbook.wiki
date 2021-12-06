@@ -28,6 +28,12 @@ It is to build products based on actual demand and not on forecasts.
 
 - [ ] - Add `Swimlanes` and `Components` to categorize responsibilities when pulling a task.
 
+
+> NOTE:
+>
+> Pulling a task means that anyone can just pull any task, there are cases where a specific devs have a specialize knowledge that fit to solve that task
+> 
+> You can make use of the Brown Bag Session so that the solution could be shared throughout the team.
 ## Resources
 1. [Kanban Pull System](https://getnave.com/blog/kanban-pull-system/)
 2. [What is a Pull System?](https://kanbanize.com/lean-management/pull/what-is-pull-system)
