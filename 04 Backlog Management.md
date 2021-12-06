@@ -320,3 +320,4 @@ Unlike User Story Mapping, it focuses more on the whole vision of the product ta
 12. https://go.productplan.com/product-strategy-playbook/
 13. https://www.easyagile.com/blog/the-ultimate-guide-to-user-story-maps/
 14. https://www.jpattonassociates.com/qa_branches_in_maps/
+15. https://www.justinmind.com/blog/user-story-mapping/
