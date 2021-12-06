@@ -1,5 +1,5 @@
 # Overview
-_WIP_
+Is the process by which the team adds, adjust, grooms, and prioritizes backlog items to make sure the most valuable product is shipped to customers.
 
 ## Goals
 _WIP_
