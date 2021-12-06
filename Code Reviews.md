@@ -158,7 +158,12 @@ _WIP_
 _WIP_
 
 ## Pre-commit hooks
-_WIP_
+```sh
+#!/bin/sh
+. "$(dirname "$0")/_/husky.sh"
+
+# your command here
+```
 
 ## Auto formatting with VS Code
 _WIP_
