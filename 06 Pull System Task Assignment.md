@@ -29,7 +29,7 @@ It is to build products based on actual demand and not on forecasts.
 - [ ] - Add `Swimlanes` and `Components` to categorize responsibilities when pulling a task.
 
 
-> NOTE:
+> **⚠️ TAKE NOTE:**
 >
 > Pulling a task means that anyone can just pull any task, there are cases where a specific devs have a specialize knowledge that fit to solve that task
 > 
