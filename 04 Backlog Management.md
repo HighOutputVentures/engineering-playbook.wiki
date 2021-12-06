@@ -94,6 +94,8 @@ ___
 
    Build a _backbone_ or _core ideas_ that make the product. 
    
+   > **💡 Advisory Note**
+   >
    > This is usually discussed by the **Product Owner** and **Product Designer**. Feel free to invite other members.
 
    **Example**:
@@ -106,7 +108,9 @@ ___
 
    Add steps to complete the step above. Make sure to have this format:
 
-   > This can be done by the Product Designer and can be collaborated with other other members.
+   > **💡 Advisory Note**
+   >
+   > This can be done by the **Product Designer** and can be collaborated with other other members.
 
    ```
    [As a Person], [I want to], [so that].
