@@ -1,8 +1,8 @@
 # Overview
-The team should manage their backlog to prioritize and not steer away from the user's demands.
+Is a process that involves a team to prioritize quality and not steer away from the user's demands.
 
 ## Goals
-Is the process by which the team adds, adjust, grooms, and prioritizes backlog items to make sure the most valuable product is shipped to customers.
+The goal of this backlog management is to help team collaborate more to give lean and optimal solutions to be shipped to the customers.
 
 # Backlog Refinement
 
