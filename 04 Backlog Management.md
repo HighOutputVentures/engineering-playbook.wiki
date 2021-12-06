@@ -172,11 +172,23 @@ ___
    ![User Story Mapping Prioritization](./assets/user-story-mapping-prioritization.png)
 
 ## What are some challenges of user story mapping?
-- No clear customer
-- No clear problem
-- Limited Utility
-- Rework and redundancy
-- Usage of different tools
+1. Limited Utility
+
+   There are some tools that can use for a decent mapping of user stories. 
+   
+   For example, [Avion](https://www.avion.io/).
+
+2. Rework and redundancy
+
+   Making adjustment and refining the user story mapping is a tedious and redundant work
+
+3. Usage of different tools
+
+   If we try to integrate using some add-on tools for Jira we can eliminate this. 
+
+   The following add-ons would be:
+   1. [Agile User Story Map PRO for Jira](https://marketplace.atlassian.com/apps/1211098/agile-user-story-map-pro-for-jira?hosting=cloud&tab=overview)
+   2. [Easy Agile](https://www.easyagile.com/blog/the-ultimate-guide-to-user-story-maps/)
 
 
 ## TIPS
