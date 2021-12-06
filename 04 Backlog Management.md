@@ -42,7 +42,7 @@ ___
 
 6. A practice for **categorization, prioritization and refinement**.
 
-## First things First.
+## First Things First.
 
 ### Define the Right Product Owner
 Product Owner should know what he wants
@@ -111,7 +111,7 @@ ___
    ```
    [As a Person], [I want to], [so that].
    ```
-   
+
       **Example**:
 
             1. Authenticate User
@@ -296,7 +296,9 @@ User Story Mapping on the other hand, the main focus is to refine the backlog to
 
 ## User story mapping vs journey mapping
 
-Journey mapping is for UX designers where they value the experience of the user's more rather than the holistic view of the product. It is more focus on the single persona or customer.
+Journey mapping is for UX designers where they value the experience of the user's more rather than the holistic view of the product. 
+
+It is more focus on the single persona or customer.
 
 Unlike User Story Mapping, it focuses more on the whole vision of the product taking by using user experience as a crutch.
 
