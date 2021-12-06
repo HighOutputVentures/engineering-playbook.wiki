@@ -63,7 +63,6 @@ To close a user story, a milestone or set for a release it is important to verif
 - [ ] - Refactoring is complete
 - [ ] - Code build without error
 - [ ] - Unit tests are written and pass
-- [ ] - Integration tests for API are written and pass
 - [ ] - Existing unit tests pass
 - [ ] - Code review is complete
 - [ ] - UX Review is complete (if applicable)
