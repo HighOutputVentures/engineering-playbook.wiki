@@ -48,9 +48,9 @@ ___
 Product Owner should know what he wants
 
 They have these 3 basic traits:
-- Knowledgeable
-- Empowered
-- Engaged
+- **Knowledgeable**
+- **Empowered**
+- **Engaged**
 
 ### Build an Empathetic Developer Team
 
