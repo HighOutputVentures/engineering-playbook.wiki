@@ -295,12 +295,6 @@ These are priority cards moved from the Backlog and ready for development.
 ## In Progress
 These are cards that are ongoing.
 
-## Blocked
-Cards that were hindered by other issues.
-
-## In Review
-These are cards that are development done but is getting a review from other collaborators.
-
 ## Ready For QA
 These are cards ready to be tested.
 
