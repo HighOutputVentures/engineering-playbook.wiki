@@ -4,6 +4,10 @@ A working agreement is a document, or a set of documents that describe how we wo
 # Definition of Ready
 When the development team picks a user story from the top of the backlog, the user story needs to have enough detail to estimate the work needed to complete the story within the sprint. If it has enough detail to estimate, it is Ready to be developed.
 
+> **💡 Advisory Note:**
+>
+> If a user story is not Ready in the beginning of the Sprint it increases the chance that the story will not be done at the end of this sprint.
+
 # Definition of Done
 Provides list of example checklists to verify that the user story or release is a success.
 
