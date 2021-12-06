@@ -108,8 +108,10 @@ ___
 
    > This can be done by the Product Designer and can be collaborated with other other members.
 
-   `[As a Person]`, `[I want to]`, `[so that]`.
-
+   ```
+   [As a Person], [I want to], [so that].
+   ```
+   
       **Example**:
 
             1. Authenticate User
