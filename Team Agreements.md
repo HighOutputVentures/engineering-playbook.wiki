@@ -1,4 +1,4 @@
-# Working Ageement
+# Working Agreement
 A working agreement is a document, or a set of documents that describe how we work together as a team and what our expectations and principles are.
 
 ## General
@@ -18,7 +18,7 @@ A working agreement is a document, or a set of documents that describe how we wo
 - We follow the git flow's naming of branches
   
   For example:
-  
+
   `feature/add-add-user-api-endpoint`
 - We merge through PRs
 
