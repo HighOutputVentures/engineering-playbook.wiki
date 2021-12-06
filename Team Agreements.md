@@ -10,8 +10,10 @@ A working agreement is a document, or a set of documents that describe how we wo
 - We add all documentations to the project repository
 
 ## Backlog Management
-- We assign ourselves a task when we are ready to work for it. and move it to In Progress
+- We follow the Definition of Ready, when we move it to `To Do`
 - We make our work visible through work
+- We assign ourselves a task when we are ready to work for it. and move it to `In Progress`
+- We follow the Definition of Done, when closing cards
 - If add a sub-task card, we make sure it matches the acceptance criteria of the user story, to avoid scope creep.
 
 ## Code Management
