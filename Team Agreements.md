@@ -1,5 +1,5 @@
 # Working Agreement
-A working agreement is a document, or a set of documents that describe how we work together as a team and what our expectations and principles are.
+A working agreement is a document that describe how we work together as a team and what our expectations and principles are.
 
 ## General
 - We work as one team towards a common goal and clear scope
