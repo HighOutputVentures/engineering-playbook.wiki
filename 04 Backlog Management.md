@@ -1,25 +1,24 @@
-# Overview
-Is a process that involves a team to prioritize quality and not steer away from the user's demands.
-
-## Goals
-The goal of this backlog management is to help team collaborate more to give lean and optimal solutions to be shipped to the customers.
+# Sections
+1. Backlog Refinement
+   1. User Story Mapping
 
 # Backlog Refinement
 
 Although there several ways to groom and refine the backlogs, we  must still pick a way where we can refine more and collaborate at the same time.
 
+## 🎯 Goals
+The team review the items on the backlog to ensure that the backlog that they are prioritized by the user's demands. This activity occurs on a regular basis and maybe an officially scheduled meeting  or an ongoing activity.
+
 ## User Story Mapping
-
-> It is a dead simple idea. Talk about the user's journey through your product by building a simple model that tells your user's story as you do.
->
->    Jeff Patton 
-
 <details>
 <summary><b>Summary</b></summary>
 
 <b>User Story Mapping</b> helps Agile team define what to build and maintain visibility for how it all fits together. They enable user-centered conversations, collaboration, and feature prioritization to align and guide iterative product development.
 </details>
 
+> It is a dead simple idea. Talk about the user's journey through your product by building a simple model that tells your user's story as you do.
+>
+>    Jeff Patton 
 ___
 
 ## Current Challenges
