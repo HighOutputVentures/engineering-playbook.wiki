@@ -176,7 +176,7 @@ ___
 
    There are some tools that can use for a decent mapping of user stories. 
    
-   For example, [Avion](https://www.avion.io/).
+   For example, [Avion](https://www.avion.io/) and [Feature Map](https://www.featuremap.co/en).
 
 2. Rework and redundancy
 
