@@ -26,6 +26,7 @@ It is to build products based on actual demand and not on forecasts.
 
 - [ ] - Apply regular retrospective, to identify existing wastes and achieve ideal team workflow.
 
+- [ ] - Add `Swimlanes` and `Components` to categorize responsibilities when pulling a task.
 
 ## Resources
 1. [Kanban Pull System](https://getnave.com/blog/kanban-pull-system/)
