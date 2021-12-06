@@ -1,8 +1,8 @@
 # Overview
-Is the process by which the team adds, adjust, grooms, and prioritizes backlog items to make sure the most valuable product is shipped to customers.
+The team should manage their backlog to prioritize and not steer away from the user's demands.
 
 ## Goals
-_WIP_
+Is the process by which the team adds, adjust, grooms, and prioritizes backlog items to make sure the most valuable product is shipped to customers.
 
 # Backlog Refinement
 
