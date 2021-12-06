@@ -23,6 +23,7 @@ A working agreement is a document that describe how we work together as a team a
 
   `feature/add-add-user-api-endpoint`
 - We merge through PRs
+- We treat documentation as code and apply the same standards
 
 
 # Definition of Ready
