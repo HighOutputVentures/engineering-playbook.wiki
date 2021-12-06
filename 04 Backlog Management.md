@@ -248,7 +248,7 @@ ____
 
 1. This work is only for the Product team or UI/UX team.
 
-      No it's a collaborative work where the core functions are initially set up by the users and product designers. Verification and elimination of redundancies is done by the whole team.
+      **No, it's a collaborative work where the core features are initially set up by the product owners and product designers**. Verification and elimination of redundancies is done by the whole team.
 
 2. It can ONLY be done at the start of the project.
 
