@@ -20,23 +20,15 @@ Welcome to the `engineering-playbook` wiki!
    6. [Pull System Task Assignment](https://github.com/HighOutputVentures/engineering-playbook/wiki/Pull-System-Task-Assignment)
    7. [Definition of Done](https://github.com/HighOutputVentures/engineering-playbook/tree/main/agile-development/04-definition-of-done)
    8. [Retrospectives](https://github.com/HighOutputVentures/engineering-playbook/wiki/Retrospectives)
-3. Developing
-   1. Overview
-   2. Refactoring
-   3. Feature Flags and Promotion
-4. Code Reviews
+3. Code Reviews
    1. Introduction
    2. Pull Requests
    3. Feedback
    4. Pair Programming
-5. Testing
-   1. BE Unit Tests
-   2. FE Unit Tests
-   3. API Integration Tests
-   4. E2E Tests
-6. Documentation
-7. Onboarding
-8.  Developer Experience (DevEx)
+4. Testing
+5. Documentation
+6. Onboarding
+7.  Developer Experience (DevEx)
 
 ## Note Types
 
