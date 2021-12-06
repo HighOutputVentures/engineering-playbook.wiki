@@ -30,10 +30,10 @@ Welcome to the `engineering-playbook` wiki!
 > **⚠️ TAKE NOTE:** This is an Example
 
 
-- 💡 - **Great Idea/Optimal Way**
+- 💡 - **Great Idea/Optimal Way/Advisory Note**
 
 
-> **💡 IT'S BEST:** This is an example
+> **💡 Advisory Note:** This is an example
 
 - 📝 - **Tips**
 
