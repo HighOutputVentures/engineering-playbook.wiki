@@ -158,6 +158,8 @@ _WIP_
 _WIP_
 
 ## Pre-commit hooks
+We're using [`husky`](https://github.com/typicode/husky)
+
 ```sh
 #!/bin/sh
 . "$(dirname "$0")/_/husky.sh"
