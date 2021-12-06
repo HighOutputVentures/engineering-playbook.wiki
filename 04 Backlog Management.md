@@ -72,7 +72,6 @@ ___
 
 ## How does USER STORY MAPPING work?
 
-### How does user story mapping work
 1. **Find out the different personas/type of users**
 
    It is better to determine different types of users or personas early on
