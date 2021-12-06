@@ -1,6 +1,28 @@
 # Working Ageement
 A working agreement is a document, or a set of documents that describe how we work together as a team and what our expectations and principles are.
 
+## General
+- We work as one team towards a common goal and clear scope
+- We make sure everyone's voice is heard, listened to
+
+
+## Communication
+- We add all documentations to the project repository
+
+## Backlog Management
+- We assign ourselves a task when we are ready to work for it. and move it to In Progress
+- We make our work visible through work
+- If add a sub-task card, we make sure it matches the acceptance criteria of the user story, to avoid scope creep.
+
+## Code Management
+- We follow the git flow's naming of branches
+  
+  For example:
+  
+  `feature/add-add-user-api-endpoint`
+- We merge through PRs
+
+
 # Definition of Ready
 When the development team picks a user story from the top of the backlog, the user story needs to have enough detail to estimate the work needed to complete the story within the sprint. If it has enough detail to estimate, it is Ready to be developed.
 
