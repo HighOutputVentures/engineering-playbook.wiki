@@ -84,9 +84,9 @@ To achieve loosely coupled components. This will allow developers to detect brea
 
 `major.minor.patch`
 
-- Major - a breaking change
-- Minor - a backwards-compatible minor change
-- Patch - no api change, fixes, or enhancements
+- `Major` - a breaking change
+- `Minor` - a backwards-compatible minor change
+- `Patch` - no api change, fixes, or enhancements
 
 ## Git Guidance
 
