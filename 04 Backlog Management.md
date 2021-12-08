@@ -312,6 +312,13 @@ Unlike User Story Mapping, it focuses more on the whole vision of the product ta
 4. Jira does not have color indicator
 
 
+# Minimalism
+- Split your work item into small chunks that are contributed in incremental commits.
+
+- Contribute your chunks frequently. Follow an iterative approach by regularly providing updates and changes to the team. This allows for instant feedback and early issue discovery and ensures you are developing in the right direction, both technically and functionally.
+
+- Do NOT work independently on your task without providing any updates to your team.
+
 ## Resources
 1. https://www.nngroup.com/articles/user-story-mapping/
 2. https://www.productplan.com/glossary/story-mapping/
@@ -327,3 +334,4 @@ Unlike User Story Mapping, it focuses more on the whole vision of the product ta
 13. https://www.easyagile.com/blog/the-ultimate-guide-to-user-story-maps/
 14. https://www.jpattonassociates.com/qa_branches_in_maps/
 15. https://www.justinmind.com/blog/user-story-mapping/
+16. http://minifesto.org/
