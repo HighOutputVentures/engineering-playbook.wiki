@@ -175,6 +175,93 @@ There are bot to help signal for code reviews.
 
 Please see, [HOV DevOps Bot](https://github.com/HighOutputVentures/hov-devops-bot)
 
+# Recipes
+
+## Gherkin
+
+### One Scenario should only have one result
+```gherkin
+Scenario: Simple product search
+    Given the shoe store home page is displayed
+    When the search phrase "red pumps" is entered
+    Then results for "red pumps" are shown
+    When the user searches for images from the results page
+    Then image results for "red pumps" are shown
+```
+It has two result since, it has two `When-Then`.
+
+Separating `When-Then` into two scenarios would create on result for each scenario.
+
+```gherkin
+Scenario: Simple Web search
+    Given the shoe store home page is displayed
+    When the search phrase "red pumps" is entered
+    Then results for "red pumps" are shown
+
+Scenario: Simple Web image search
+    Given shoe store search results for "red pumps" are displayed
+    When the user searches for images from the results page
+    Then image results for "red pumps" are shown
+```
+
+
+### Deliver it in declarative form that enough to have a descriptive steps
+```gherkin
+Scenario: Shoes
+  Given I want shoes
+  When I buy shoes
+  Then I get them
+```
+
+This is a declarative form, BUT too vague and ambiguous.
+
+```gherkin
+Scenario: Purchase shoes through the app
+  Given my username is "jessica8494"
+  And my password is "PleaseDontPutSecretsInGherkin"
+  When I navigate the browser to "www.shoestore.com"
+  And I enter my username into the "Username" field
+  And I enter my password into the "Password" field
+  And I click the login button
+  And I wait "10" seconds
+  Then the Shoe Store home page is displayed
+  And the title banner contains the text "Shoe Store"
+  And the shopping cart is empty
+  When I click the search bar
+  And I type "red pumps" into the search bar
+  And I click the search button
+  And I wait "30" seconds
+  Then the search results page is displayed
+  And the search results page shows "10" results per page
+  And ...
+```
+
+Now take this another example, a complete opposite of the previous one. This is written in an imperative form and it is too descriptive.
+
+```gherkin
+Scenario: Add shoes to the shopping cart
+  Given the shoe store home page is displayed
+  When the shopper searches for "red pumps"
+  And the shopper adds the first result to the cart
+  Then the cart has one pair of "red pumps"
+```
+
+### Make use of datatable to display different examples using same input
+
+```gherkin
+Scenario outline: Invalid Password
+  GIVEN the password contain <invalid-format>
+  WHEN the user navigate to another field
+  THEN it would notify an error
+
+   | invalid-format |
+   | -------------- |
+   | test           |
+   | 123            |
+   | teeest123      |
+   | qwetest123     |
+```
+
 ## Resources
 1. [High Output Engineering -- Code Review](https://www.notion.so/highoutput/Code-Review-80d4445e3527418a96e922bab557bd4b)
-2. 
+2. [Better Behavior Driven Development -- 4 Rules Writing Good Gherkin](https://techbeacon.com/app-dev-testing/better-behavior-driven-development-4-rules-writing-good-gherkin)

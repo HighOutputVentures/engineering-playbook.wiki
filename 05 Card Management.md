@@ -106,10 +106,15 @@ Add more details to eliminate assumptions.
 
 Make use of `Gherkin`'s syntax by using `GIVEN`, `WHEN`, `THEN` and many more.
 
+1. It should be written in 3rd Person
+2. Each step should be declarative
+3. Each should define a scenario
+
+For more details, [Acceptance Criteria]().
 
 <details>
 <summary><b>Example(s)</b></summary>
-
+    Scenario: PENDING requests cannot be approved immediately
 
     GIVEN the request have the status PENDING
 
