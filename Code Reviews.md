@@ -357,4 +357,6 @@ It could run alone and should not rely to other scenarios in order to run correc
 2. [Better Behavior Driven Development -- 4 Rules Writing Good Gherkin](https://techbeacon.com/app-dev-testing/better-behavior-driven-development-4-rules-writing-good-gherkin)
 3. [Are Gherkin Scenario with Multiple When-Then Pairs Okay](https://automationpanda.com/2018/02/03/are-gherkin-scenarios-with-multiple-when-then-pairs-okay/)
 4. [Should gherkin steps use first-person or third-person?](https://automationpanda.com/2017/01/18/should-gherkin-steps-use-first-person-or-third-person/)
-5. 
+5. [BDD -- Collaboration without automation](https://automationpanda.com/2017/07/26/bdd%e2%80%91%e2%80%91-collaboration-without-automation/)
+6. [BDD -- Automation without Collaboration](https://automationpanda.com/2017/07/26/bdd-automation-without-collaboration/)
+7. [BDD Example Mapping](https://automationpanda.com/2018/02/27/bdd-example-mapping/)
