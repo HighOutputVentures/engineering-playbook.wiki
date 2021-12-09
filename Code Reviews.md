@@ -152,10 +152,54 @@ If the reviewers have not responded in a reasonable time (a day or two), ping th
 
 
 ## Eslint
-_WIP_
+```json
+{
+  "parser": "@typescript-eslint/parser",
+  "plugins": ["@typescript-eslint", "import"],
+  "extends": [
+    "airbnb-base",
+    "plugin:@typescript-eslint/recommended",
+    "plugin:import/typescript"
+  ],
+  "settings": {
+    "import/resolver": {
+      "typescript": {}
+    }
+  },
+  "env": {
+    "node": true,
+    "mocha": true
+  },
+  "rules": {
+    "max-len": ["error", 128],
+    "import/extensions": "off",
+    "func-names": "off",
+    "semi": "off",
+    "no-shadow": "off",
+    "@typescript-eslint/no-shadow": ["error"],
+    "import/no-extraneous-dependencies": "off",
+    "@typescript-eslint/semi": ["error"],
+    "@typescript-eslint/explicit-module-boundary-types": "off",
+    "import/prefer-default-export": "off",
+    "@typescript-eslint/ban-types": "off",
+    "class-methods-use-this": "off",
+    "object-curly-spacing": "off",
+    "@typescript-eslint/object-curly-spacing": ["error", "always"],
+  }
+
+}
+
+```
 
 ## Setting up Prettier
-_WIP_
+```json
+{
+  "singleQuote": true,
+  "trailingComma": "all",
+  "tabWidth": 2,
+  "semi": true
+}
+```
 
 ## Pre-commit hooks
 We're using [`husky`](https://github.com/typicode/husky)
@@ -168,7 +212,13 @@ We're using [`husky`](https://github.com/typicode/husky)
 ```
 
 ## Auto formatting with VS Code
-_WIP_
+```json
+{
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": true
+  },
+}
+```
 
 # Slack Bot Integration
 There are bot to help signal for code reviews.
