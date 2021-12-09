@@ -246,7 +246,7 @@ Scenario: Add shoes to the shopping cart
   Then the cart has one pair of "red pumps"
 ```
 
-### Make use of datatable to display different examples using same input
+### Make use of datatable to display unique examples
 
 ```gherkin
 Scenario outline: Invalid Password
@@ -261,6 +261,13 @@ Scenario outline: Invalid Password
    | teeest123      |
    | qwetest123     |
 ```
+
+### More focus and less confusion
+
+### Each test failure points to a unique problem
+
+### Can be easily traced
+1 behavior -> 1 example -> 1 scenario -> 1 test -> 1 result
 
 ## Resources
 1. [High Output Engineering -- Code Review](https://www.notion.so/highoutput/Code-Review-80d4445e3527418a96e922bab557bd4b)
