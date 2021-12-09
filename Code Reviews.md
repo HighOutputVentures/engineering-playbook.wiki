@@ -180,6 +180,8 @@ Please see, [HOV DevOps Bot](https://github.com/HighOutputVentures/hov-devops-bo
 ## Gherkin
 
 ### One Scenario should only have one result
+1 behavior -> 1 example -> 1 scenario -> 1 test -> 1 result
+
 ```gherkin
 Scenario: Simple product search
     Given the shoe store home page is displayed
@@ -204,6 +206,9 @@ Scenario: Simple Web image search
     Then image results for "red pumps" are shown
 ```
 
+This is easy to trace because each failure points to a unique problem.
+
+It is concise and more focus on a particular scenario.
 
 ### Deliver it in declarative form that enough to have a descriptive steps
 ```gherkin
@@ -262,15 +267,14 @@ Scenario outline: Invalid Password
    | qwetest123     |
 ```
 
-### More focus and less confusion
-
-### Each test failure points to a unique problem
-
-### Can be easily trace
-1 behavior -> 1 example -> 1 scenario -> 1 test -> 1 result
-
-
 ### Make use of third person and be consistent throughout the scenario
+```gherkin
+Scenario: Guests only see the promos
+  Given the guest is unregistered.   
+  When the guests applies to a promo
+  Then he sees an error pop up message
+```
+
 
 ### Remove ambiguity
 ```gherkin
