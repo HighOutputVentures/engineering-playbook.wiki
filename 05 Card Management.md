@@ -311,9 +311,8 @@ These are the cards that failed on testing.
 
 ## Done
 These are cards that passed the testing phase.
-
-## Released
 These are cards that got tagged using `Git`.
+
 
 ## Card Flow
 _WIP_ Draw a diagram here
