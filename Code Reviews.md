@@ -338,7 +338,7 @@ And the results page shows image links for "sneakers"
 And the results page shows video links for "sneakers"
 ```
 
-## Make it consistent
+### Make it consistent
 - `Given` steps should use past or present-perfect tense, because they represent an initial state that must already be established.
 - `When` steps should use present tense, because they represent actions actively performed as part of the behavior.
 - `Then` steps should use present or future tense, because they represent what should happen after the behavior actions.
