@@ -266,8 +266,23 @@ Scenario outline: Invalid Password
 
 ### Each test failure points to a unique problem
 
-### Can be easily traced
+### Can be easily trace
 1 behavior -> 1 example -> 1 scenario -> 1 test -> 1 result
+
+
+### Make use of third person and be consistent throughout the scenario
+
+### Remove ambiguity
+```gherkin
+And image links for "sneakers"
+And video links for "sneakers"
+```
+
+Clarify it like this:
+```gherkin
+And the results page shows image links for "sneakers"
+And the results page shows video links for "sneakers"
+```
 
 ## Resources
 1. [High Output Engineering -- Code Review](https://www.notion.so/highoutput/Code-Review-80d4445e3527418a96e922bab557bd4b)
