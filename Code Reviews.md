@@ -348,6 +348,13 @@ And the results page shows video links for "sneakers"
 - `When` steps **should use present tense**, because they represent actions actively performed as part of the behavior.
 - `Then` steps **should use present or future tense**, because they represent what should happen after the behavior actions.
 
+### Each `Scenario` should be independent
+
+It could run alone and should not rely to other scenario in order to run correctly.
+
 ## Resources
 1. [High Output Engineering -- Code Review](https://www.notion.so/highoutput/Code-Review-80d4445e3527418a96e922bab557bd4b)
 2. [Better Behavior Driven Development -- 4 Rules Writing Good Gherkin](https://techbeacon.com/app-dev-testing/better-behavior-driven-development-4-rules-writing-good-gherkin)
+3. [Are Gherkin Scenario with Multiple When-Then Pairs Okay](https://automationpanda.com/2018/02/03/are-gherkin-scenarios-with-multiple-when-then-pairs-okay/)
+4. [Should gherkin steps use first-person or third-person?](https://automationpanda.com/2017/01/18/should-gherkin-steps-use-first-person-or-third-person/)
+5. 
