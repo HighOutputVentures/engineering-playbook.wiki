@@ -350,7 +350,7 @@ And the results page shows video links for "sneakers"
 
 ### Each `Scenario` should be independent
 
-It could run alone and should not rely to other scenario in order to run correctly.
+It could run alone and should not rely to other scenarios in order to run correctly.
 
 ## Resources
 1. [High Output Engineering -- Code Review](https://www.notion.so/highoutput/Code-Review-80d4445e3527418a96e922bab557bd4b)
