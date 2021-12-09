@@ -342,9 +342,9 @@ And the results page shows video links for "sneakers"
 ```
 
 ### Make it consistent
-- `Given` steps should use past or present-perfect tense, because they represent an initial state that must already be established.
-- `When` steps should use present tense, because they represent actions actively performed as part of the behavior.
-- `Then` steps should use present or future tense, because they represent what should happen after the behavior actions.
+- `Given` steps **should use past or present-perfect tense**, because they represent an initial state that must already be established.
+- `When` steps **should use present tense**, because they represent actions actively performed as part of the behavior.
+- `Then` steps **should use present or future tense**, because they represent what should happen after the behavior actions.
 
 ## Resources
 1. [High Output Engineering -- Code Review](https://www.notion.so/highoutput/Code-Review-80d4445e3527418a96e922bab557bd4b)
