@@ -110,8 +110,6 @@ Make use of `Gherkin`'s syntax by using `GIVEN`, `WHEN`, `THEN` and many more.
 2. Each step should be declarative
 3. Each should define a scenario
 
-For more details, [Acceptance Criteria]().
-
 <details>
 <summary><b>Example(s)</b></summary>
     Scenario: PENDING requests cannot be approved immediately
@@ -121,8 +119,9 @@ For more details, [Acceptance Criteria]().
     WHEN the admin tries to approve it
 
     THEN it should return an error
-
 </details>
+
+For more details, [Acceptance Criteria]().
 
 ## Terms
 
