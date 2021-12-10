@@ -123,6 +123,12 @@ Make use of `Gherkin`'s syntax by using `GIVEN`, `WHEN`, `THEN` and many more.
 
 For more details, [Acceptance Criteria]().
 
+> **⚠️ TAKE NOTE:** 
+> 
+> Not all acceptance criteria that is written under the story card
+> are worth to be written in test automation.
+> 
+> For more details see, [Writing an E2E tests]()
 ## Terms
 
 1. It consists of a subject and a predicate, For example.
