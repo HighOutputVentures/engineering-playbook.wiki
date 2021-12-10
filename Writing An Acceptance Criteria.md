@@ -78,6 +78,8 @@ Scenario: Add shoes to the shopping cart
   Then the cart has one pair of "red pumps"
 ```
 
+This example, have the right balance **to be declarative and at the same time have clear steps**.
+
 ### Make use of datatable to display unique examples
 
 ```gherkin
