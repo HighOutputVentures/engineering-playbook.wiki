@@ -3,16 +3,16 @@ Welcome to the `engineering-playbook` wiki!
 # Table of Contents
 
 1. **Engineering Foundational Checklists**
-   1. [Overview](https://github.com/HighOutputVentures/engineering-playbook/wiki/01-Engineering-Foundational-Checklist)
+   1. [Overview]()
 2. **Agile Development**
-   1. [Overview](https://github.com/HighOutputVentures/engineering-playbook/blob/main/agile-development)
-   2. [Daily Standup](https://github.com/HighOutputVentures/engineering-playbook/tree/main/agile-development/00-daily-standup)
-   3. [Open Collaboration](https://github.com/HighOutputVentures/engineering-playbook/tree/main/agile-development/01-open-collaboration)
-   4. [Backlog Management](https://github.com/HighOutputVentures/engineering-playbook/wiki/Backlog-Management)
-   5. [Card Management](https://github.com/HighOutputVentures/engineering-playbook/wiki/02-Card-Management)
-   6. [Pull System Task Assignment](https://github.com/HighOutputVentures/engineering-playbook/wiki/Pull-System-Task-Assignment)
-   7. [Definition of Done](https://github.com/HighOutputVentures/engineering-playbook/tree/main/agile-development/04-definition-of-done)
-   8. [Retrospectives](https://github.com/HighOutputVentures/engineering-playbook/wiki/Retrospectives)
+   1. [Overview]()
+   2. [Daily Standup]()
+   3. [Open Collaboration]()
+   4. [Backlog Management]()
+   5. [Card Management]()
+   6. [Pull System Task Assignment]()
+   7. [Definition of Done]()
+   8. [Retrospectives]()
 3. **Code Reviews**
 
 ## Note Types

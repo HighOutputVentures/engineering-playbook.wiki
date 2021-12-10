@@ -135,3 +135,4 @@ Take note of this steps and it's intention.
 4. [BDD -- Collaboration without automation](https://automationpanda.com/2017/07/26/bdd%e2%80%91%e2%80%91-collaboration-without-automation/)
 5. [BDD -- Automation without Collaboration](https://automationpanda.com/2017/07/26/bdd-automation-without-collaboration/)
 6. [BDD Example Mapping](https://automationpanda.com/2018/02/27/bdd-example-mapping/)
+7. [What is a good feature or user story template](https://www.aha.io/roadmapping/guide/requirements-management/what-is-a-good-feature-or-user-story-template)
