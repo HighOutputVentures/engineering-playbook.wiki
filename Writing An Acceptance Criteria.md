@@ -85,7 +85,7 @@ This example, have the right balance **to be declarative and at the same time ha
 ```gherkin
 Scenario outline: Invalid Password
   GIVEN the password contain <invalid-format>
-  WHEN the user navigate to another field
+  WHEN the user navigates to another field
   THEN it would notify an error
 
    | invalid-format |
