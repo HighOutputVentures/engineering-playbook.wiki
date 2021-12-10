@@ -37,6 +37,7 @@ It is concise and more focus on a particular scenario.
 > `1 behavior -> 1 example -> 1 scenario -> 1 test -> 1 result`
 
 ### Deliver it in declarative form,  enough to have a descriptive steps
+
 ```gherkin
 Scenario: Shoes
   Given I want shoes
@@ -44,7 +45,7 @@ Scenario: Shoes
   Then I get them
 ```
 
-This is a declarative form, BUT too vague and ambiguous.
+This is a declarative form, BUT **too vague and ambiguous**.
 
 ```gherkin
 Scenario: Purchase shoes through the app
@@ -67,7 +68,7 @@ Scenario: Purchase shoes through the app
   And ...
 ```
 
-Now take this another example, a complete opposite of the previous one. This is written in an imperative form and it is too descriptive.
+Now take this another example, a complete opposite of the previous one. This is written in an imperative form and **it is too descriptive**.
 
 ```gherkin
 Scenario: Add shoes to the shopping cart
