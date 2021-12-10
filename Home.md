@@ -13,7 +13,7 @@ Welcome to the `engineering-playbook` wiki!
    6. [Pull System Task Assignment](https://github.com/HighOutputVentures/engineering-playbook/wiki/Pull-System-Task-Assignment)
    7. [Definition of Done](https://github.com/HighOutputVentures/engineering-playbook/tree/main/agile-development/04-definition-of-done)
    8. [Retrospectives](https://github.com/HighOutputVentures/engineering-playbook/wiki/Retrospectives)
-3. Code Reviews
+3. **Code Reviews**
 
 ## Note Types
 
