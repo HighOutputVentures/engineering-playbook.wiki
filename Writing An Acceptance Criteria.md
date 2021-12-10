@@ -36,7 +36,7 @@ It is concise and more focus on a particular scenario.
 > 
 > `1 behavior -> 1 example -> 1 scenario -> 1 test -> 1 result`
 
-### Deliver it in declarative form that enough to have a descriptive steps
+### Deliver it in declarative form,  enough to have a descriptive steps
 ```gherkin
 Scenario: Shoes
   Given I want shoes
