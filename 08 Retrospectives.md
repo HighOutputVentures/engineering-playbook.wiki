@@ -19,6 +19,3 @@ Conducts agile retrospective for each iteration and project milestone.
 
 ## Iteration Retrospective
 Iteration reviews should follow the ceremony of the retrospective script, but using less time and fewer activities than the project or milestone retrospective. Iteration (sprint) retrospectives will focus more on execution and implementation details and how the team can improve execution for future iterations.
-
-
-## 4 Ls Retrospective

@@ -13,7 +13,7 @@ Changes should go througl Pull Request (PR) for code review.
 ```markdown
 ## Description
 
-Add description
+Put your description here
 
 ## References
 
@@ -139,7 +139,7 @@ If the reviewers have not responded in a reasonable time (a day or two), ping th
 - Are we logging the customer's sensitive information?
 
 ### Style
-- Are there extraneous comments? If the code isn't clear enough to explain itself, then the code should be made simpler. Comments may be there to explain why some code exists.
+- Are there extraneous comments? If the code isn't clear enough to explain itself, then the code shoul be made simpler. Comments may be there to explain why some code exists.d
 - Does the code adhere to the style guide/conventions that have agreed upon? We use automated styling like, `Pretter`.
 - 
 ### Tests
