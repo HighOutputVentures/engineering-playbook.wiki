@@ -104,6 +104,8 @@ Scenario: Guests only see the promos
   Then he sees an error pop up message
 ```
 
+This example, have a clear persona.
+
 
 ### Remove ambiguity
 ```gherkin
@@ -111,20 +113,20 @@ And image links for "sneakers"
 And video links for "sneakers"
 ```
 
-Clarify it like this:
+Have ambigious steps, clarify it like this:
+
 ```gherkin
 And the results page shows image links for "sneakers"
 And the results page shows video links for "sneakers"
 ```
 
 ### Make it consistent
+
+Take note of this steps and it's intention.
+
 - `Given` steps **should use past or present-perfect tense**, because they represent an initial state that must already be established.
 - `When` steps **should use present tense**, because they represent actions actively performed as part of the behavior.
 - `Then` steps **should use present or future tense**, because they represent what should happen after the behavior actions.
-
-### Each `Scenario` should be independent
-
-It could run alone and should not rely to other scenarios in order to run correctly.
 
 ## Resources
 1. [Better Behavior Driven Development -- 4 Rules Writing Good Gherkin](https://techbeacon.com/app-dev-testing/better-behavior-driven-development-4-rules-writing-good-gherkin)

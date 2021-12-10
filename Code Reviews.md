@@ -231,5 +231,9 @@ Please see, [HOV DevOps Bot](https://github.com/HighOutputVentures/hov-devops-bo
 
 ## Gherkin
 
+### Each `Scenario` should be independent
+
+It could run alone and should not rely to other scenarios in order to run correctly.
+
 ## Resources
 1. [High Output Engineering -- Code Review](https://www.notion.so/highoutput/Code-Review-80d4445e3527418a96e922bab557bd4b)
