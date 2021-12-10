@@ -107,6 +107,8 @@ If the reviewers have not responded in a reasonable time (a day or two), ping th
 ### User Facing Changes
 - If the code involves a user-facing change, is there an image that explains the functionality? If not, it might be key to validate the PR to ensure the change does what is expected.
 - Ensure UI changes look good without unexpected behavior.
+
+
 ### Design
 - Do the interactions of the various pieces of code in the PR make sense?
 - Does the code recognize and incorporate architectures and coding patterns?
